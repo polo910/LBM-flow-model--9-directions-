@@ -1,0 +1,21 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "MSVC",
+	"compiler-id" : "MSVC",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"dir-cur-bld" : "C:/Users/Miko\u0142aj/CLionProjects/Przeplyw_cpu/cmake-build-debug",
+	"dir-cur-src" : "C:/Users/Miko\u0142aj/CLionProjects/Przeplyw_cpu",
+	"dir-top-bld" : "C:/Users/Miko\u0142aj/CLionProjects/Przeplyw_cpu/cmake-build-debug",
+	"dir-top-src" : "C:/Users/Miko\u0142aj/CLionProjects/Przeplyw_cpu",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : 
+	[
+		"C:\\Libraries\\SDL2-2.28.5\\include"
+	],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "C:/Users/Miko\u0142aj/CLionProjects/Przeplyw_cpu/cmake-build-debug/CMakeFiles/LBM_cpu.dir"
+}

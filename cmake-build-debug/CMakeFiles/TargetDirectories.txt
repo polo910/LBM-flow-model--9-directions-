@@ -1,0 +1,3 @@
+C:/Users/Mikołaj/CLionProjects/Przeplyw_cpu/cmake-build-debug/CMakeFiles/Przeplyw_cpu.dir
+C:/Users/Mikołaj/CLionProjects/Przeplyw_cpu/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Mikołaj/CLionProjects/Przeplyw_cpu/cmake-build-debug/CMakeFiles/rebuild_cache.dir

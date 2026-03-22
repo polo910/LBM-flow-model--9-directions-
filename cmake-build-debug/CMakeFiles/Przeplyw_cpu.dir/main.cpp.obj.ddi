@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CMakeFiles\\Przeplyw_cpu.dir\\main.cpp.obj",
+            "outputs": [
+                "C:\\Users\\Mikołaj\\CLionProjects\\Przeplyw_cpu\\cmake-build-debug\\vc140.pdb",
+                "CMakeFiles\\Przeplyw_cpu.dir\\main.cpp.obj.ddi"
+            ],
+            "requires": []
+        }
+    ]
+}
